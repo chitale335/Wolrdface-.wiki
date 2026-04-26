@@ -1,4 +1,4 @@
-Welcome to the Wolrdface- wiki!
+[worldface]https://worldface.lovable.app)Welcome to the Wolrdface- wiki!
 About Me
 
 I am King Misori, a Kenyan artist and businessman with a strong passion for creativity, innovation, and growth. I use my skills in art, branding, and digital platforms to express ideas, build identity, and connect with people. My goal is to grow both personally and professionally while making an impact in the creative and business world.
